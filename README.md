@@ -1,10 +1,9 @@
-# 📱 Android Activity Lifecycle
+# Android Activity Lifecycle
 
 A simple Android application developed using **Kotlin** that demonstrates the **Android Activity Lifecycle**. This project helps beginners understand how Android activities transition between different lifecycle states by displaying lifecycle callback events.
 
----
 
-## 📖 Overview
+## Overview
 
 The Android Activity Lifecycle defines how an activity behaves from the moment it is created until it is destroyed. This project demonstrates the execution of the lifecycle callback methods:
 
@@ -18,9 +17,9 @@ The Android Activity Lifecycle defines how an activity behaves from the moment i
 
 Understanding these methods is essential for managing application state, user interactions, and system resources efficiently. :contentReference[oaicite:0]{index=0}
 
----
 
-## ✨ Features
+
+## Features
 
 - Built using **Kotlin**
 - Demonstrates the complete Activity Lifecycle
@@ -28,9 +27,8 @@ Understanding these methods is essential for managing application state, user in
 - Uses AndroidX libraries
 - Simple and easy-to-understand code
 
----
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 | Technology | Version |
 |------------|---------|
@@ -42,11 +40,11 @@ Understanding these methods is essential for managing application state, user in
 | Minimum SDK | 24 |
 | Target SDK | 34 |
 
----
 
-## 📂 Project Structure
 
-```
+## Project Structure
+
+
 Android_Lifecycle/
 │
 ├── app/
@@ -64,11 +62,11 @@ Android_Lifecycle/
 │
 ├── Gradle Scripts/
 └── README.md
-```
 
----
 
-## 🚀 Getting Started
+
+
+## Getting Started
 
 ### Prerequisites
 
@@ -80,35 +78,28 @@ Android_Lifecycle/
 
 Clone the repository:
 
-```bash
+
 git clone https://github.com/swarupa-2003/Android_Lifecycle.git
-```
+
 
 Open the project in Android Studio, sync Gradle, and run it on an Android emulator or a physical device.
 
----
 
-## 📸 Screenshots
 
-Create a folder named **screenshots** inside your repository and add your screenshots.
+## 📸 Screenrecord
 
-### Android Studio
 
-```markdown
-![Android Studio](screenshots/project.png)
-```
+https://github.com/user-attachments/assets/5f87df3b-a8d5-4826-9cc4-48a517506750
 
-### Application Output
 
-```markdown
-![Application Output](screenshots/app.png)
-```
 
----
 
-## 🔄 Android Activity Lifecycle
 
-```
+
+
+## Android Activity Lifecycle
+
+
 onCreate()
       ↓
 onStart()
@@ -130,13 +121,12 @@ onStart()
 onResume()
       ↓
 onDestroy()
-```
+
 
 The lifecycle callbacks are invoked automatically by the Android operating system as the activity moves between different states. :contentReference[oaicite:1]{index=1}
 
----
 
-## 📚 Learning Outcomes
+## Learning Outcomes
 
 After completing this project, you will understand:
 
@@ -146,9 +136,8 @@ After completing this project, you will understand:
 - Basic Android application structure
 - Running applications using Android Emulator
 
----
 
-## 🔮 Future Enhancements
+##  Future Enhancements
 
 - Display lifecycle events using Toast messages
 - Show lifecycle logs in a TextView
@@ -156,9 +145,9 @@ After completing this project, you will understand:
 - Demonstrate Intent navigation
 - Include Fragment Lifecycle example
 
----
 
-## 👩‍💻 Author
+
+##  Author
 
 **Swarupa S**
 
@@ -167,9 +156,10 @@ After completing this project, you will understand:
 
 GitHub: https://github.com/swarupa-2003
 
----
 
-## 📄 License
+
+
+## License
 
 This project is created for educational purposes.
 
